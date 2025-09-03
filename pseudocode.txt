@@ -1,0 +1,11 @@
+Program menghitung Area of Rectangle
+
+begin
+In = Rectangle
+Numeric nLength, nWidth, nArea
+Display “Enter Lenght and Area of Rectangle :”
+Accept nLength, nWidth
+
+nArea = nLength*nWidth
+Display “Area of Rectangle :” nArea
+End
